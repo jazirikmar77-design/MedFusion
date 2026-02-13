@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MedFusion - HealthTech Platform</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+<h2>MedFusion</h2>
+<nav>
+<a href="#">Home</a>
+<a href="#dashboard">Dashboard</a>
+<a href="#ai">AI</a>
+<a href="login.html">Login</a>
+</nav>
+</header>
+
+<section class="landing">
+<h1 class="gradient-text">MedFusion</h1>
+<p class="subtitle">Next-Generation Medical Intelligence</p>
+<a href="#dashboard" class="main-btn">Explore Platform</a>
+</section>
+
+<section id="dashboard" class="card">
+<h2>User Dashboard</h2>
+<p id="level">Level: Beginner</p>
+<p id="score">Score: 0</p>
+<div id="progressCircle"></div>
+</section>
+
+<section class="card">
+<h2>BMI Calculator</h2>
+<input type="number" id="weight" placeholder="Weight (kg)">
+<input type="number" id="height" placeholder="Height (cm)">
+<button onclick="calculateBMI()">Calculate</button>
+<p id="bmiResult"></p>
+</section>
+
+<section class="card">
+<h2>Water Tracker</h2>
+<button onclick="drinkWater()">Drink Glass</button>
+<div class="progress-bar">
+<div id="waterProgress"></div>
+</div>
+<p id="waterText">0 / 8 Glasses</p>
+</section>
+
+<section class="card">
+<h2>Calories Calculator</h2>
+<input type="number" id="age" placeholder="Age">
+<input type="number" id="weightCal" placeholder="Weight">
+<input type="number" id="heightCal" placeholder="Height">
+<button onclick="calculateCalories()">Calculate</button>
+<p id="calResult"></p>
+</section>
+
+<section class="card">
+<h2>Health Analytics</h2>
+<canvas id="barChart"></canvas>
+</section>
+
+<section id="ai" class="card">
+<h2>AI Health Assistant</h2>
+<input type="text" id="aiInput" placeholder="Ask about health...">
+<button onclick="aiResponse()">Ask</button>
+<p id="aiOutput"></p>
+</section>
+
+<footer>
+<p>MedFusion © 2026</p>
+<p>Revolutionizing Digital Health</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
